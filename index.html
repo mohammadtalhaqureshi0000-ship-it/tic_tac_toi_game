@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Tic Tac Toe</h1>
+
+    <!-- Start Button -->
+    <button id="startBtn" onclick="startGame()">Start Game</button>
+
+    <!-- Game Container -->
+    <div id="start" style="display: none;">
+        <h2 id="message"></h2>
+
+        <div class="board">
+            <button onclick="getClicked(this)"></button>
+            <button onclick="getClicked(this)"></button>
+            <button onclick="getClicked(this)"></button>
+
+            <button onclick="getClicked(this)"></button>
+            <button onclick="getClicked(this)"></button>
+            <button onclick="getClicked(this)"></button>
+
+            <button onclick="getClicked(this)"></button>
+            <button onclick="getClicked(this)"></button>
+            <button onclick="getClicked(this)"></button>
+        </div>
+
+        <button class="reset" onclick="resetGame()">Reset Game</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
